@@ -8,7 +8,7 @@ from pydantic_settings import (
 
 class Settings(BaseSettings):
 
-    APP_NAME: str = "PROLIBER News API"
+    APP_NAME: str = "News API"
 
     APP_VERSION: str = "1.0.0"
 

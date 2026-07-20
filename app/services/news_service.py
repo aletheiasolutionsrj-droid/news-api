@@ -32,6 +32,8 @@ from app.services.metrics_service import (
     registrar_noticias,
 )
 
+from dateutil.parser import ParserError
+
 
 def buscar_noticias(
     request: BuscarRequest,
@@ -63,7 +65,7 @@ def buscar_noticias(
         },
     )
 
-    resultado = []
+    resultado: list[NoticiaResponse] = []
 
     for noticia in noticias_google[: request.limite]:
 
@@ -128,9 +130,7 @@ def buscar_noticias(
                     url_real
                 )
 
-            veiculo = urlparse(
-                url_real
-            ).netloc
+            veiculo = urlparse(url_real).hostname or ""
 
             data_publicacao = None
 
@@ -142,7 +142,7 @@ def buscar_noticias(
                         publicado
                     )
 
-            except Exception:
+            except (ParserError, ValueError, TypeError):
 
                 logger.warning(
                     "Erro ao converter data",

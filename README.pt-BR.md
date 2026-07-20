@@ -90,6 +90,7 @@ A News API resolve esse problema oferecendo um único endpoint REST capaz de pes
 - Uvicorn
 - Docker
 - Pytest
+- Google News
 
 ---
 

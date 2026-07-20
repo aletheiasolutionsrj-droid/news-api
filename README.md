@@ -18,7 +18,7 @@ Designed for automation workflows, AI pipelines and integrations with platforms 
 ## Table of Contents
 
 - [Overview](#overview)
-- [Why tis project?](#Why-this-project)
+- [Why this project?](#Why-this-project)
 - [Features](#features)
 - [Technology Stack](#technology-stack)
 - [Screenshots](#screenshots)
@@ -83,6 +83,7 @@ News API solves this problem by exposing a single REST endpoint capable of searc
 - Uvicorn
 - Docker
 - Pytest
+- Google News
 
 ## Screenshots
 

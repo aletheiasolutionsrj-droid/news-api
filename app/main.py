@@ -38,13 +38,13 @@ app = FastAPI(
     openapi_url="/openapi.json",
 
     contact={
-        "name": "PROLIBER",
-        "url": "https://proliber.com.br",
+        "name": "News API",
+        "url": "https://github.com/aletheiasolutionsrj-droid/news-api",
     },
 
     license_info={
-        "name": "Private API",
-    },
+        "name": "MIT",
+    }
 )
 
 logger.info(
@@ -76,5 +76,6 @@ async def root():
             "service": settings.APP_NAME,
             "status": "online",
             "version": settings.APP_VERSION,
+            "docs": "/docs"
         }
     )
